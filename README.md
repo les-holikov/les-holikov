@@ -37,7 +37,3 @@ Long-term I'm aiming at Platform/Infra Engineering — high-load, well-designed 
 | **Backend** | NestJS/TypeScript APIs with TypeORM, Postgres, Redis caching |
 
 ---
-
-### 📌 Featured project
-
-**[Knossos](https://github.com/les-holikov/knossos)** — a DevOps portfolio project. The app itself (a small NestJS warehouse API) is deliberately simple; the point is everything around it: Docker, CI/CD, Terraform-managed AWS infrastructure, and cloud deployment.
